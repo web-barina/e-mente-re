@@ -1,0 +1,7 @@
+@use '../global'as *;
+
+.rc-entry {
+    position: relative;
+    padding: rem(100) 0;
+    overflow: clip;
+}

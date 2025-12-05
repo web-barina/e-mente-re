@@ -1,0 +1,127 @@
+@use '../global'as *;
+
+.rc-interview {
+    position: relative;
+    padding: rem(100) 0;
+    overflow: clip;
+
+    @include mq(md) {
+        padding: rem(50) 0;
+    }
+}
+
+
+.rc-interview__section {
+    &:not(:first-child) {
+        margin-top: rem(100);
+
+        @include mq(md) {
+            margin-top: rem(50);
+        }
+    }
+}
+
+.rc-interview__content {
+    display: flex;
+    align-items: center;
+    gap: rem(60);
+
+    @include mq(md) {
+        flex-direction: column;
+        gap: rem(30);
+    }
+}
+
+.rc-interview__section--01 {
+    .rc-interview__content {
+        @include mq(md) {
+            flex-direction: column;
+        }
+    }
+}
+
+.rc-interview__section--02 {
+    .rc-interview__content {
+        flex-direction: row-reverse;
+
+        @include mq(md) {
+            flex-direction: column;
+        }
+    }
+}
+
+.rc-interview__section--03 {
+    .rc-interview__content {
+        @include mq(md) {
+            flex-direction: column;
+        }
+    }
+}
+
+.rc-interview__text {
+    flex: 1;
+
+    @include mq(md) {
+        width: 100%;
+    }
+}
+
+.rc-interview__heading {
+    font-size: rem(32);
+    font-weight: $bold;
+    line-height: 1.6;
+    color: $green_498800;
+
+    @include mq(lg) {
+        font-size: rem(28);
+    }
+
+    @include mq(md) {
+        font-size: rem(20);
+    }
+}
+
+.rc-interview__description {
+    font-size: rem(16);
+    line-height: 1.8;
+    color: $black_171717;
+    margin-top: rem(30);
+
+    @include mq(md) {
+        font-size: rem(14);
+        margin-top: rem(20);
+    }
+}
+
+.rc-interview__image {
+    flex: 1;
+    width: 100%;
+
+    @include mq(md) {
+        width: 100%;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 3;
+        object-fit: cover;
+        display: block;
+    }
+}
+
+.rc-interview__images {
+    flex: 1;
+    display: flex;
+    gap: rem(30);
+    width: 100%;
+
+    @include mq(md) {
+        flex-direction: column;
+        gap: rem(20);
+    }
+
+    .rc-interview__image {
+        flex: 1;
+    }
+}
