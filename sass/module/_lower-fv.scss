@@ -6,20 +6,87 @@
   justify-content: center;
   align-items: center;
   height: rem(500);
+
+  /* なみなみ背景の余白 */
+  margin-block: calc(var(--_mask-height) * -1);
+  padding-block: var(--_mask-height);
+
+  /* デコレーション背景 */
+  background-image: url(../../assets/images/common/bg-deco-sp.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  background-color: #fff;
+
+  /* 上の波 + 中央 + 下の波 */
+  mask-image: url(../../assets/images/common/bg-wave-01.png), linear-gradient(#fff 0 0), url(../../assets/images/common/bg-wave-02.png);
+  mask-size: 100% var(--_mask-height), 100% calc(100% - var(--_mask-height) * 2), 100% var(--_mask-height);
+  mask-repeat: repeat-x, no-repeat, repeat-x;
+  mask-position: top center, center, bottom center;
+
+  @include mq('md') {
+    background-image: url(../../assets/images/common/bg-deco-pc.png);
+  }
 }
 
+//黄色丸
 .lower-fv::before {
   content: '';
   position: absolute;
   inset: 0;
-  background-image: url(https://picsum.photos/id/1015/800/450.jpg);
+  background-image: url(../../assets/images/common/fv-circle.svg);
   background-size: cover;
   background-repeat: no-repeat;
   width: 100%;
   height: 100%;
   z-index: -1;
 }
-
-.lower-fv p {
-  font-size: 100px;
+//緑背景
+.lower-fv::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: $green_498800;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+}
+.lower-fv__content {
+  display: flex;
+  flex-direction: row;
+  gap: rem(10);
+}
+.lower-fv__text-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: rem(10);
+}
+.lower-fv__main-text {
+  font-size: rem(48);
+  font-weight: $bold;
+  line-height: calc(48 / 48);
+  color: $black_171717;
+  letter-spacing: 0.075em;
+}
+.lower-fv__sub-text {
+  font-size: rem(20);
+  font-weight: $bold;
+  line-height: calc(20 / 20);
+  color: $black_171717;
+  letter-spacing: 0.075em;
+}
+.lower-fv__note {
+  font-size: rem(16);
+  font-weight: $bold;
+  line-height: calc(16 / 16);
+  color: $black_171717;
+  letter-spacing: 0.075em;
+}
+.lower-fv__image {
+  width: rem(200);
+}
+.lower-fv__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }

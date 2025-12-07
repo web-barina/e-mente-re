@@ -1,143 +1,106 @@
-@use '../global'as *;
+@use '../global' as *;
 
 .rc-interview {
-    position: relative;
-    padding: rem(100) 0;
-    overflow: clip;
+  position: relative;
+  padding: rem(100) 0;
+  overflow: clip;
 
-    @include mq(md) {
-        padding: rem(50) 0;
-    }
+  @include mq(md) {
+    padding: rem(50) 0;
+  }
 }
 
-
 .rc-interview__section {
-    &:not(:first-child) {
-        margin-top: rem(100);
-
-        @include mq(md) {
-            margin-top: rem(50);
-        }
-    }
+  display: flex;
+  flex-direction: row;
+  gap: rem(60);
 }
 
 .rc-interview__content {
-    display: flex;
-    align-items: center;
-    gap: rem(60);
+  display: flex;
+  flex-direction: column;
+  gap: rem(60);
 
-    @include mq(md) {
-        flex-direction: column;
-        gap: rem(30);
-    }
-}
-
-.rc-interview__section--01 {
-    .rc-interview__content {
-        @include mq(md) {
-            flex-direction: column;
-        }
-    }
-}
-
-.rc-interview__section--02 {
-    .rc-interview__content {
-        flex-direction: row-reverse;
-
-        @include mq(md) {
-            flex-direction: column;
-        }
-    }
-}
-
-.rc-interview__section--03 {
-    .rc-interview__content {
-        @include mq(md) {
-            flex-direction: column;
-        }
-    }
+  @include mq(md) {
+    gap: rem(30);
+  }
 }
 
 .rc-interview__text {
-    flex: 1;
+  flex: 1;
 
-    @include mq(md) {
-        width: 100%;
-    }
+  @include mq(md) {
+    width: 100%;
+  }
 }
 
 .rc-interview__heading {
-    font-size: rem(32);
-    font-weight: $bold;
-    line-height: 1.6;
-    color: $green_498800;
-
-    @include mq(lg) {
-        font-size: rem(28);
-    }
-
-    @include mq(md) {
-        font-size: rem(20);
-    }
+  font-size: rem(30);
+  font-weight: $black;
+  line-height: calc(50 / 30);
+  letter-spacing: 0.075em;
+  color: $black_171717;
 }
-
-.rc-interview__question {
-    display: flex;
-    align-items: center;
-    gap: rem(10);
-    background-color: $green_498800;
-    color: $white;
-    padding-block: rem(10);
-    padding-inline: rem(20);
-    border-radius: 100vmax;
-    font-size: rem(16);
-    font-weight: $bold;
-    line-height: 1.8;
-    margin-bottom: rem(30);
-
-}
-
 .rc-interview__description {
-    font-size: rem(16);
-    line-height: 1.8;
-    color: $black_171717;
-    margin-top: rem(30);
-
-    @include mq(md) {
-        font-size: rem(14);
-        margin-top: rem(20);
-    }
+  font-size: rem(18);
+  font-weight: $regular;
+  line-height: calc(36 / 18);
+  letter-spacing: 0.075em;
+  color: $black_171717;
 }
+
+/*-------------クエスチョン-------------*/
+.rc-interview__question {
+  position: relative;
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  gap: rem(5);
+  background-color: $green_498800;
+  color: $white;
+  padding-block: rem(10);
+  padding-inline: rem(20);
+  border-radius: 100vmax;
+  font-size: rem(16);
+  font-weight: $bold;
+  line-height: 1.8;
+}
+.rc-interview__question::before {
+  content: '';
+  position: absolute;
+  bottom: rem(-9);
+  left: rem(20);
+  width: rem(11);
+  height: rem(11);
+  background-color: $green_498800;
+  clip-path: polygon(50% 100%, 0 0, 100% 0);
+}
+.rc-interview__question-number {
+  font-size: maxrem(18);
+  font-family: $noto;
+  font-weight: $bold;
+  letter-spacing: 0.075em;
+  line-height: calc(40 / 18);
+  color: $white;
+}
+.rc-interview__question-text {
+  font-size: maxrem(16);
+  font-family: $gen;
+  font-weight: $bold;
+  letter-spacing: 0.075em;
+  line-height: calc(40 / 16);
+  color: $white;
+}
+/*-------------クエスチョンここまで-------------*/
 
 .rc-interview__image {
-    flex: 1;
-    width: 100%;
-
-    @include mq(md) {
-        width: 100%;
-    }
-
-    img {
-        width: 100%;
-        height: auto;
-        aspect-ratio: 4 / 3;
-        object-fit: cover;
-        display: block;
-    }
+  width: 100%;
 }
-
-.rc-interview__images {
-    flex: 1;
-    display: flex;
-    gap: rem(30);
-    width: 100%;
-
-    @include mq(md) {
-        flex-direction: column;
-        gap: rem(20);
-    }
-
-    .rc-interview__image {
-        flex: 1;
-    }
+.rc-interview__image img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 600 / 400;
+  object-fit: cover;
+  display: block;
+  border-radius: rem(50);
 }

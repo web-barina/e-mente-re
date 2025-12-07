@@ -1,0 +1,35 @@
+@use '../global' as *;
+.rc-interview-character__text {
+  font-size: maxrem(20);
+  font-family: $noto; //nunito
+  font-weight: $bold;
+  letter-spacing: 0em;
+  line-height: calc(40 / 20);
+  color: $black_171717;
+  text-align: center;
+  text-transform: capitalize;
+}
+
+.rc-interview-character__list {
+  display: flex;
+  flex-direction: row;
+  gap: rem(30);
+  justify-content: center;
+  align-items: center;
+}
+.rc-interview-character__item {
+  width: rem(140);
+  aspect-ratio: 1;
+  object-fit: cover;
+  display: block;
+  border-radius: 100vmax;
+  background-color: $yellow_f1cf00;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+@media (any-hover: hover) {
+  .rc-interview-character__item:hover {
+    background-color: $white;
+    filter: grayscale(100%);
+  }
+}
