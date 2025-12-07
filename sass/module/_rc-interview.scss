@@ -81,6 +81,22 @@
     }
 }
 
+.rc-interview__question {
+    display: flex;
+    align-items: center;
+    gap: rem(10);
+    background-color: $green_498800;
+    color: $white;
+    padding-block: rem(10);
+    padding-inline: rem(20);
+    border-radius: 100vmax;
+    font-size: rem(16);
+    font-weight: $bold;
+    line-height: 1.8;
+    margin-bottom: rem(30);
+
+}
+
 .rc-interview__description {
     font-size: rem(16);
     line-height: 1.8;
