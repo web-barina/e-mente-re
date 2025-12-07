@@ -1,87 +1,83 @@
-@use '../global'as *;
+@use '../global' as *;
 
 .rc-entry {
-    position: relative;
-    padding: rem(100) 0;
-    overflow: clip;
+  position: relative;
+  padding: rem(100) 0;
 
-    @include mq(md) {
-        padding: rem(50) 0;
-    }
+  @include mq(md) {
+    padding: rem(50) 0;
+  }
 }
 
 .rc-entry__section {
-    &:not(:first-child) {
-        margin-top: rem(80);
+  &:not(:first-child) {
+    margin-top: rem(80);
 
-        @include mq(md) {
-            margin-top: rem(50);
-        }
+    @include mq(md) {
+      margin-top: rem(50);
     }
+  }
 }
 
 .rc-entry__title {
-    background-color: $green_498800;
-    color: $white;
-    font-size: rem(24);
-    font-weight: $bold;
-    padding: rem(15) rem(30);
-    border-radius: rem(8) rem(8) 0 0;
-    margin-bottom: 0;
+  background-color: $green_498800;
+  color: $white;
+  font-size: rem(24);
+  font-weight: $bold;
+  padding: rem(15) rem(30);
+  border-radius: rem(15);
+  margin-bottom: 0;
 
-    @include mq(md) {
-        font-size: rem(18);
-        padding: rem(12) rem(20);
-    }
+  @include mq(md) {
+    font-size: rem(18);
+    padding: rem(12) rem(20);
+  }
 }
 
 .rc-entry__list {
-    background-color: $white;
-    border: 1px solid #e0e0e0;
-    border-top: none;
-    border-radius: 0 0 rem(8) rem(8);
-    padding: 0;
-    margin: 0;
+  background-color: $white;
+  padding: 0;
+  margin: 0;
 }
 
 .rc-entry__item {
-    display: flex;
-    border-bottom: 1px dotted #d0d0d0;
-    padding: rem(20) rem(30);
+  display: flex;
+  border-bottom: 1px dotted #e6e6e6;
+  padding: rem(20) rem(30);
 
-    @include mq(md) {
-        flex-direction: column;
-        padding: rem(15) rem(20);
-    }
+  @include mq(md) {
+    flex-direction: column;
+    padding: rem(15) rem(20);
+  }
 
-    &:last-child {
-        border-bottom: none;
-    }
+  &:last-child {
+    border-bottom: none;
+  }
 }
 
 .rc-entry__term {
-    font-size: rem(16);
-    font-weight: $bold;
-    color: $black_171717;
-    width: rem(280);
-    flex-shrink: 0;
-    line-height: 1.8;
+  font-size: rem(16);
+  font-weight: $bold;
+  color: $black_171717;
+  width: rem(280);
+  flex-shrink: 0;
+  line-height: 1.8;
 
-    @include mq(md) {
-        width: 100%;
-        font-size: rem(14);
-        margin-bottom: rem(8);
-    }
+  @include mq(md) {
+    width: 100%;
+    font-size: rem(14);
+    margin-bottom: rem(8);
+  }
 }
 
 .rc-entry__desc {
-    font-size: rem(16);
-    color: $black_171717;
-    line-height: 1.8;
-    flex: 1;
-    margin: 0;
+  font-size: rem(16);
+  color: $black_171717;
+  line-height: 1.8;
+  flex: 1;
+  margin: 0;
 
-    @include mq(md) {
-        font-size: rem(14);
-    }
+  @include mq(md) {
+    font-size: rem(14);
+  }
 }

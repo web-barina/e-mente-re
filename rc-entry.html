@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="ja">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
     <meta name="format-detection" content="telephone=no" />
@@ -43,231 +42,259 @@
 
     <!-- Adobe Fonts -->
     <script>
-        (function (d) {
-            var config = {
-                    kitId: "gvk0tpa",
-                    scriptTimeout: 3000,
-                    async: true,
-                },
-                h = d.documentElement,
-                t = setTimeout(function () {
-                    h.className = h.className.replace(/\bwf-loading\b/g, "") + " wf-inactive";
-                }, config.scriptTimeout),
-                tk = d.createElement("script"),
-                f = false,
-                s = d.getElementsByTagName("script")[0],
-                a;
-            h.className += " wf-loading";
-            tk.src = "https://use.typekit.net/" + config.kitId + ".js";
-            tk.async = true;
-            tk.onload = tk.onreadystatechange = function () {
-                a = this.readyState;
-                if (f || (a && a != "complete" && a != "loaded")) return;
-                f = true;
-                clearTimeout(t);
-                try {
-                    Typekit.load(config);
-                } catch (e) {}
-            };
-            s.parentNode.insertBefore(tk, s);
-        })(document);
+      (function (d) {
+        var config = {
+            kitId: "gvk0tpa",
+            scriptTimeout: 3000,
+            async: true,
+          },
+          h = d.documentElement,
+          t = setTimeout(function () {
+            h.className = h.className.replace(/\bwf-loading\b/g, "") + " wf-inactive";
+          }, config.scriptTimeout),
+          tk = d.createElement("script"),
+          f = false,
+          s = d.getElementsByTagName("script")[0],
+          a;
+        h.className += " wf-loading";
+        tk.src = "https://use.typekit.net/" + config.kitId + ".js";
+        tk.async = true;
+        tk.onload = tk.onreadystatechange = function () {
+          a = this.readyState;
+          if (f || (a && a != "complete" && a != "loaded")) return;
+          f = true;
+          clearTimeout(t);
+          try {
+            Typekit.load(config);
+          } catch (e) {}
+        };
+        s.parentNode.insertBefore(tk, s);
+      })(document);
     </script>
-</head>
+  </head>
 
-<body>
+  <body>
     <div class="body-bg">
-        <div class="body-bg__img"></div>
+      <div class="body-bg__img"></div>
 
-        <header class="header">
-            <div class="header__inner inner"></div>
-        </header>
+      <header class="header">
+        <div class="header__inner inner"></div>
+      </header>
 
-        <main>
-            <div class="lower-fv wave-bg-mt-bottom">
-                <p>下層FV</p>
+      <main>
+        <div class="lower-fv wave-bg-mt-bottom">
+          <div class="lower-fv__inner inner">
+            <div class="lower-fv__entry-content">
+              <div class="lower-fv__entry-text-wrapper">
+                <h1 class="lower-fv__title">募集要項</h1>
+                <p class="lower-fv__subtitle">our job</p>
+              </div>
+              <div class="lower-fv__entry-text-wrapper">
+                <p class="lower-fv__entry-text">失敗も成功も、すべては成長のプロセス。</p>
+                <p class="lower-fv__entry-text">あなたの“やる気”が、未来を変えるエネルギーになる。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section class="rc-entry">
+          <div class="rc-entry__inner inner">
+            <!-- 求人内容 -->
+            <div class="rc-entry__section">
+              <h2 class="rc-entry__title">求人内容</h2>
+              <dl class="rc-entry__list">
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">募集職種・分野</dt>
+                  <dd class="rc-entry__desc">機械の保守点検メンテナンス、各種工事の施工監理</dd>
+                </div>
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">仕事内容</dt>
+                  <dd class="rc-entry__desc">
+                    各種機械、装置、制御盤、消防設備等の点検、整備及び修理<br />
+                    工事管理<br />
+                    報告書の作成等
+                  </dd>
+                </div>
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">雇用形態</dt>
+                  <dd class="rc-entry__desc">正社員</dd>
+                </div>
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">雇用期間</dt>
+                  <dd class="rc-entry__desc">雇用期間の定めなし</dd>
+                </div>
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">就業場所</dt>
+                  <dd class="rc-entry__desc">
+                    事業所住所と同じ<br />
+                    〒739-0604 広島県大竹市北栄4-21<br />
+                    JR大竹駅から 徒歩5分<br />
+                    マイカー通勤可(駐車場あり)
+                  </dd>
+                </div>
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">年齢</dt>
+                  <dd class="rc-entry__desc">
+                    年齢制限 あり (35歳以下)<br />
+                    [長期勤続によるキャリア形成を図るため]
+                  </dd>
+                </div>
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">学歴</dt>
+                  <dd class="rc-entry__desc">
+                    必須 高校以上<br />
+                    [機械・電気経験者優遇]
+                  </dd>
+                </div>
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">必要な免許・資格</dt>
+                  <dd class="rc-entry__desc">普通自動車免許 必須</dd>
+                </div>
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">試用期間</dt>
+                  <dd class="rc-entry__desc">
+                    あり 期間:6ヶ月<br />
+                    6ヶ月嘱託雇用(時給:1,200~1,800円)
+                  </dd>
+                </div>
+              </dl>
+
+              <!-- 賃金・手当 -->
+              <h2 class="rc-entry__title">賃金・手当</h2>
+              <dl class="rc-entry__list">
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">基本給</dt>
+                  <dd class="rc-entry__desc">
+                    192,000円 ～ 423,200円<br />
+                    (一般社員)
+                  </dd>
+                </div>
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">手当</dt>
+                  <dd class="rc-entry__desc">
+                    家族手当<br />
+                    住宅手当<br />
+                    (該当者)
+                  </dd>
+                </div>
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">通勤手当</dt>
+                  <dd class="rc-entry__desc">
+                    実費支給<br />
+                    上限 月額 28,800円
+                  </dd>
+                </div>
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">昇給</dt>
+                  <dd class="rc-entry__desc">
+                    あり<br />
+                    金額 1月あたり 10,900円 ～ 17,200円<br />
+                    (前年度実績)
+                  </dd>
+                </div>
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">賞与</dt>
+                  <dd class="rc-entry__desc">
+                    あり<br />
+                    年3回 (前年度実績)<br />
+                    賞与月数計 6.00ヶ月分 (前年度実績)<br />
+                    試用期間(嘱託期間)は、賞与なし
+                  </dd>
+                </div>
+              </dl>
+
+              <!-- 労働時間 -->
+              <h2 class="rc-entry__title">労働時間</h2>
+              <dl class="rc-entry__list">
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">就業時間</dt>
+                  <dd class="rc-entry__desc">8:00 ～ 17:00</dd>
+                </div>
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">時間外労働</dt>
+                  <dd class="rc-entry__desc">
+                    あり<br />
+                    月平均 20時間<br />
+                    36協定による特別条項あり<br />
+                    [工期の都合及び緊急の保守点検・修繕のため、1年に6回を限度として1ヶ月79時間、1年750時間まで]
+                  </dd>
+                </div>
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">休憩時間</dt>
+                  <dd class="rc-entry__desc">60分</dd>
+                </div>
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">年間休日数</dt>
+                  <dd class="rc-entry__desc">120日</dd>
+                </div>
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">休日等</dt>
+                  <dd class="rc-entry__desc">
+                    土/日/祝日/その他<br />
+                    その他: 盆、年末年始、会社カレンダーによる<br />
+                    週休二日制: 毎週<br />
+                    年次有給休暇日数 10日間 (6ヶ月経過後)
+                  </dd>
+                </div>
+              </dl>
             </div>
 
-            <section class="rc-entry">
-                <div class="rc-entry__inner inner">
-                    <!-- 求人内容 -->
-                    <div class="rc-entry__section">
-                        <h2 class="rc-entry__title">求人内容</h2>
-                        <dl class="rc-entry__list">
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">募集職種・分野</dt>
-                                <dd class="rc-entry__desc">機械の保守点検メンテナンス、各種工事の施工監理</dd>
-                            </div>
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">仕事内容</dt>
-                                <dd class="rc-entry__desc">
-                                    各種機械、装置、制御盤、消防設備等の点検、整備及び修理<br>
-                                    工事管理<br>
-                                    報告書の作成等
-                                </dd>
-                            </div>
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">雇用形態</dt>
-                                <dd class="rc-entry__desc">正社員</dd>
-                            </div>
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">雇用期間</dt>
-                                <dd class="rc-entry__desc">雇用期間の定めなし</dd>
-                            </div>
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">就業場所</dt>
-                                <dd class="rc-entry__desc">
-                                    事業所住所と同じ<br>
-                                    〒739-0604 広島県大竹市北栄4-21<br>
-                                    JR大竹駅から 徒歩5分<br>
-                                    マイカー通勤可(駐車場あり)
-                                </dd>
-                            </div>
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">年齢</dt>
-                                <dd class="rc-entry__desc">
-                                    年齢制限 あり (35歳以下)<br>
-                                    [長期勤続によるキャリア形成を図るため]
-                                </dd>
-                            </div>
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">学歴</dt>
-                                <dd class="rc-entry__desc">
-                                    必須 高校以上<br>
-                                    [機械・電気経験者優遇]
-                                </dd>
-                            </div>
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">必要な免許・資格</dt>
-                                <dd class="rc-entry__desc">普通自動車免許 必須</dd>
-                            </div>
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">試用期間</dt>
-                                <dd class="rc-entry__desc">
-                                    あり 期間:6ヶ月<br>
-                                    6ヶ月嘱託雇用(時給:1,200~1,800円)
-                                </dd>
-                            </div>
-                        </dl>
-                    </div>
-
-                    <!-- 賃金・手当 -->
-                    <div class="rc-entry__section">
-                        <h2 class="rc-entry__title">賃金・手当</h2>
-                        <dl class="rc-entry__list">
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">基本給</dt>
-                                <dd class="rc-entry__desc">
-                                    192,000円 ～ 423,200円<br>
-                                    (一般社員)
-                                </dd>
-                            </div>
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">手当</dt>
-                                <dd class="rc-entry__desc">
-                                    家族手当<br>
-                                    住宅手当<br>
-                                    (該当者)
-                                </dd>
-                            </div>
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">通勤手当</dt>
-                                <dd class="rc-entry__desc">
-                                    実費支給<br>
-                                    上限 月額 28,800円
-                                </dd>
-                            </div>
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">昇給</dt>
-                                <dd class="rc-entry__desc">
-                                    あり<br>
-                                    金額 1月あたり 10,900円 ～ 17,200円<br>
-                                    (前年度実績)
-                                </dd>
-                            </div>
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">賞与</dt>
-                                <dd class="rc-entry__desc">
-                                    あり<br>
-                                    年3回 (前年度実績)<br>
-                                    賞与月数計 6.00ヶ月分 (前年度実績)<br>
-                                    試用期間(嘱託期間)は、賞与なし
-                                </dd>
-                            </div>
-                        </dl>
-                    </div>
-
-                    <!-- 労働時間 -->
-                    <div class="rc-entry__section">
-                        <h2 class="rc-entry__title">労働時間</h2>
-                        <dl class="rc-entry__list">
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">就業時間</dt>
-                                <dd class="rc-entry__desc">8:00 ～ 17:00</dd>
-                            </div>
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">時間外労働</dt>
-                                <dd class="rc-entry__desc">
-                                    あり<br>
-                                    月平均 20時間<br>
-                                    36協定による特別条項あり<br>
-                                    [工期の都合及び緊急の保守点検・修繕のため、1年に6回を限度として1ヶ月79時間、1年750時間まで]
-                                </dd>
-                            </div>
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">休憩時間</dt>
-                                <dd class="rc-entry__desc">60分</dd>
-                            </div>
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">年間休日数</dt>
-                                <dd class="rc-entry__desc">120日</dd>
-                            </div>
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">休日等</dt>
-                                <dd class="rc-entry__desc">
-                                    土/日/祝日/その他<br>
-                                    その他: 盆、年末年始、会社カレンダーによる<br>
-                                    週休二日制: 毎週<br>
-                                    年次有給休暇日数 10日間 (6ヶ月経過後)
-                                </dd>
-                            </div>
-                        </dl>
-                    </div>
-
-                    <!-- その他の労働条件 -->
-                    <div class="rc-entry__section">
-                        <h2 class="rc-entry__title">その他の労働条件</h2>
-                        <dl class="rc-entry__list">
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">加入保険</dt>
-                                <dd class="rc-entry__desc">雇用/労災/健康/厚生年金</dd>
-                            </div>
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">退職金制度</dt>
-                                <dd class="rc-entry__desc">あり(勤続3年以上)</dd>
-                            </div>
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">定年制</dt>
-                                <dd class="rc-entry__desc">あり(一律 60歳)</dd>
-                            </div>
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">再雇用制度</dt>
-                                <dd class="rc-entry__desc">あり(上限 70歳まで)</dd>
-                            </div>
-                            <div class="rc-entry__item">
-                                <dt class="rc-entry__term">勤務延長</dt>
-                                <dd class="rc-entry__desc">なし</dd>
-                            </div>
-                        </dl>
-                    </div>
+            <!-- その他の労働条件 -->
+            <div class="rc-entry__section">
+              <h2 class="rc-entry__title">その他の労働条件</h2>
+              <dl class="rc-entry__list">
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">加入保険</dt>
+                  <dd class="rc-entry__desc">雇用/労災/健康/厚生年金</dd>
                 </div>
-            </section>
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">退職金制度</dt>
+                  <dd class="rc-entry__desc">あり(勤続3年以上)</dd>
+                </div>
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">定年制</dt>
+                  <dd class="rc-entry__desc">あり(一律 60歳)</dd>
+                </div>
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">再雇用制度</dt>
+                  <dd class="rc-entry__desc">あり(上限 70歳まで)</dd>
+                </div>
+                <div class="rc-entry__item">
+                  <dt class="rc-entry__term">勤務延長</dt>
+                  <dd class="rc-entry__desc">なし</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </section>
+        <section class="rc-entry-form">
+          <div class="rc-entry-form__inner inner">
+            <h2 class="rc-entry-form__title">フォームが入る</h2>
+          </div>
+        </section>
+      </main>
 
-        </main>
-
-        <footer class="footer wave-bg-footer">
-            <p>フッター</p>
-        </footer>
+      <footer class="footer wave-bg-footer">
+        <div class="footer__inner inner">
+          <a href="index.html" class="footer__logo">
+            <img src="./assets/images/common/logo.svg" alt="イーメンテ" width="100" height="100" />
+          </a>
+        </div>
+        <div class="footer__address-wrapper">
+          <p class="footer__address">〒739-0604 広島県大竹市北栄4番21号</p>
+          <div class="footer__contact">
+            <p class="footer__tel">Tel：0827-53-5311</p>
+            <p class="footer__fax">Fax：0827-52-0612</p>
+          </div>
+        </div>
+        <div class="footer__content">
+          <div class="footer__button-wrapper">
+            <a href="#" class="footer__button">corporate</a>
+            <a href="#" class="footer__button">contact</a>
+          </div>
+          <small class="footer__copyright">© Recruit Co., Ltd. All Rights Reserved.</small>>
+        </div>
+      </footer>
     </div>
-</body>
-
+  </body>
 </html>
