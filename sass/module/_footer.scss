@@ -1,20 +1,44 @@
 @use '../global' as *;
 
+.footer {
+  padding-top: rem(100);
+  padding-bottom: rem(100);
+  @include mq(md) {
+    padding-top: rem(50);
+  }
+}
+.footer__inner.inner {
+  @include mq(md) {
+    max-width: rem(540);
+  }
+}
+
 .footer__layout {
   display: flex;
   flex-direction: row;
   gap: rem(50);
   justify-content: space-between;
+  @include mq(md) {
+    flex-direction: column;
+    gap: rem(30);
+  }
 }
 .footer__logo {
   transition: all 0.3s ease;
   width: rem(350);
   aspect-ratio: 350 / 91;
+  @include mq(md) {
+    width: rem(200);
+  }
 }
 .footer__logo:hover {
   opacity: 0.8;
 }
-
+.footer__content {
+  @include mq(md) {
+    text-align: center;
+  }
+}
 .footer__address,
 .footer__tel,
 .footer__fax {
@@ -24,14 +48,22 @@
   letter-spacing: 0.075em;
   line-height: calc(34 / 18);
   color: $black_171717;
+  @include mq(md) {
+    font-size: maxrem(16);
+  }
 }
 .footer__copy {
+  display: inline-block;
   font-size: maxrem(14);
   font-family: $gen; //nunito
   font-weight: $bold;
   letter-spacing: 0em;
   line-height: calc(40 / 14);
   color: $black_171717;
+  text-align: right;
+  @include mq(md) {
+    font-size: maxrem(12);
+  }
 }
 .footer__button-wrapper {
   display: flex;
@@ -42,14 +74,15 @@
   }
 }
 .footer__button {
+  position: relative;
   border-radius: 100vmax;
   padding-block: rem(20);
   padding-left: rem(50);
-  padding-right: rem(30);
+  padding-right: rem(80);
   border: 2px solid $green_498800;
   font-size: maxrem(22);
   font-family: $noto; //nunito
-  font-weight: $green_498800;
+  font-weight: $black;
   letter-spacing: 0.075em;
   line-height: calc(40 / 22);
   color: $green_498800;
@@ -57,7 +90,27 @@
   background-color: $white;
   transition: all 0.3s ease;
 }
-.footer__button:hover {
+.footer__button::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: rem(30);
+  transform: translateY(-50%);
+  width: rem(16);
+  aspect-ratio: 16 / 15;
+  mask-image: url('../../assets/images/common/arrow.svg');
+  mask-size: cover;
+  mask-position: center;
+  mask-repeat: no-repeat;
   background-color: $green_498800;
-  color: $white;
+  transition: all 0.3s ease;
+}
+@media (any-hover: hover) {
+  .footer__button:hover {
+    background-color: $green_498800;
+    color: $white;
+  }
+  .footer__button:hover::before {
+    background-color: $white;
+  }
 }

@@ -9,18 +9,26 @@
     padding: rem(50) 0;
   }
 }
+.rc-interview__inner.inner {
+  @include mq(md) {
+    max-width: rem(540);
+  }
+}
 .rc-interview__section-layout {
   display: flex;
   flex-direction: column;
   gap: rem(80);
+  @include mq(md) {
+    gap: rem(30);
+  }
 }
 .rc-interview__section {
-  display: flex;
-  flex-direction: row;
-  gap: rem(50);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
 
   @include mq(md) {
     flex-direction: column;
+    gap: rem(20);
   }
 }
 
@@ -44,18 +52,22 @@
 .rc-interview__content {
   display: flex;
   flex-direction: column;
-  gap: rem(60);
+  gap: rem(23);
 
   @include mq(md) {
     display: contents; // SP時は子要素を直接の子要素として扱う
+    gap: rem(20);
   }
 }
 
 .rc-interview__text {
-  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: rem(18);
 
   @include mq(md) {
     width: 100%;
+    gap: rem(10);
   }
 }
 
@@ -65,6 +77,9 @@
   line-height: calc(50 / 30);
   letter-spacing: 0.075em;
   color: $black_171717;
+  @include mq(md) {
+    font-size: maxrem(22);
+  }
 }
 .rc-interview__description {
   font-size: rem(18);
@@ -72,6 +87,9 @@
   line-height: calc(36 / 18);
   letter-spacing: 0.075em;
   color: $black_171717;
+  @include mq(md) {
+    font-size: maxrem(16);
+  }
 }
 
 /*-------------クエスチョン-------------*/
@@ -81,14 +99,13 @@
   display: flex;
   align-items: center;
   gap: rem(5);
-  background-color: $green_498800;
-  color: $white;
-  padding-block: rem(10);
+  background-color: $green_6db41c;
+  padding-block: rem(3);
   padding-inline: rem(20);
   border-radius: 100vmax;
-  font-size: rem(16);
-  font-weight: $bold;
-  line-height: 1.8;
+  @include mq(md) {
+    padding-block: rem(5);
+  }
 }
 .rc-interview__question::before {
   content: '';
@@ -97,15 +114,15 @@
   left: rem(20);
   width: rem(11);
   height: rem(11);
-  background-color: $green_498800;
+  background-color: $green_6db41c;
   clip-path: polygon(50% 100%, 0 0, 100% 0);
 }
 .rc-interview__question-number {
   font-size: maxrem(18);
-  font-family: $noto;
+  font-family: $noto; //nunito
   font-weight: $bold;
   letter-spacing: 0.075em;
-  line-height: calc(40 / 18);
+  line-height: 1.5;
   color: $white;
 }
 .rc-interview__question-text {
@@ -113,23 +130,44 @@
   font-family: $gen;
   font-weight: $bold;
   letter-spacing: 0.075em;
-  line-height: calc(40 / 16);
+  line-height: 1.5;
   color: $white;
 }
 /*-------------クエスチョンここまで-------------*/
 
+/*-------------画像共通-------------*/
 .rc-interview__image {
-  width: 100%;
+  width: calc(100% - rem(50));
+  margin-left: rem(50);
+  @include mq(md) {
+    margin-left: 0;
+    width: 70%;
+    margin-inline: auto;
+  }
 }
 .rc-interview__image img {
   width: 100%;
   height: auto;
   object-fit: cover;
-  aspect-ratio: 600 / 400;
+  aspect-ratio: 600 / 400; //デフォルトではこの比率
   display: block;
   border-radius: rem(50);
+  @include mq(md) {
+    border-radius: rem(20);
+  }
 }
-.rc-interview__image--02 img {
+/*-------------画像共通ここまで-------------*/
+
+/*-------------画像個別-------------*/
+.rc-interview__image--as1 {
+  margin-right: rem(50);
+  margin-left: 0;
+
+  @include mq(md) {
+    margin-right: 0;
+  }
+}
+.rc-interview__image--as1 img {
   aspect-ratio: 600 / 600;
 }
 .rc-interview__section-image {
@@ -142,4 +180,18 @@
   aspect-ratio: 1300 / 600;
   display: block;
   border-radius: rem(50);
+  @include mq(md) {
+    border-radius: rem(20);
+  }
 }
+/*-------------画像個別ここまで-------------*/
+
+/*-------------キャラクター-------------*/
+.rc-interview__character {
+  width: 100%;
+  margin-top: rem(113);
+  @include mq(md) {
+    margin-top: rem(50);
+  }
+}
+/*-------------キャラクターここまで-------------*/
