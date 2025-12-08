@@ -1,12 +1,8 @@
 @use '../global' as *;
 
 .footer {
-  padding-top: rem(100);
-  padding-bottom: rem(100);
-  @include mq(md) {
-    padding-top: rem(50);
-  }
 }
+
 .footer__inner.inner {
   @include mq(md) {
     max-width: rem(540);
@@ -24,6 +20,7 @@
   }
 }
 .footer__logo {
+  display: inline-block;
   transition: all 0.3s ease;
   width: rem(350);
   aspect-ratio: 350 / 91;
@@ -34,9 +31,31 @@
 .footer__logo:hover {
   opacity: 0.8;
 }
-.footer__content {
+.footer__content01,
+.footer__content02 {
+  display: flex;
+  flex-direction: column;
+  gap: rem(19);
   @include mq(md) {
     text-align: center;
+  }
+}
+.footer__content02 {
+  margin-top: rem(60);
+  @include mq(md) {
+    margin-top: rem(0);
+  }
+}
+.footer__address-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+.footer__contact {
+  display: flex;
+  gap: rem(20);
+  @include mq(md) {
+    flex-direction: column;
+    gap: rem(10);
   }
 }
 .footer__address,
@@ -46,42 +65,30 @@
   font-family: $gen;
   font-weight: $bold;
   letter-spacing: 0.075em;
-  line-height: calc(34 / 18);
+  line-height: 1.7;
   color: $black_171717;
   @include mq(md) {
     font-size: maxrem(16);
   }
 }
-.footer__copy {
-  display: inline-block;
-  font-size: maxrem(14);
-  font-family: $gen; //nunito
-  font-weight: $bold;
-  letter-spacing: 0em;
-  line-height: calc(40 / 14);
-  color: $black_171717;
-  text-align: right;
-  @include mq(md) {
-    font-size: maxrem(12);
-  }
-}
 .footer__button-wrapper {
   display: flex;
   flex-direction: row;
-  gap: rem(20);
+  gap: rem(9);
   @include mq(md) {
     flex-direction: column;
+    gap: rem(10);
   }
 }
 .footer__button {
   position: relative;
   border-radius: 100vmax;
-  padding-block: rem(20);
+  padding-block: rem(11);
   padding-left: rem(50);
-  padding-right: rem(80);
+  padding-right: rem(93);
   border: 2px solid $green_498800;
   font-size: maxrem(22);
-  font-family: $noto; //nunito
+  font-family: $nunito; //nunito
   font-weight: $black;
   letter-spacing: 0.075em;
   line-height: calc(40 / 22);
@@ -112,5 +119,19 @@
   }
   .footer__button:hover::before {
     background-color: $white;
+  }
+}
+
+.footer__copy {
+  display: inline-block;
+  font-size: maxrem(14);
+  font-family: $nunito;
+  font-weight: $regular;
+  letter-spacing: 0em;
+  line-height: calc(40 / 14);
+  color: $black_171717;
+  text-align: right;
+  @include mq(md) {
+    font-size: maxrem(12);
   }
 }

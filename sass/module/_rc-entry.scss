@@ -9,6 +9,11 @@
   }
 }
 
+.rc-entry__inner.inner {
+  @include mq(md) {
+    max-width: rem(540);
+  }
+}
 .rc-entry__section {
   &:not(:first-child) {
     margin-top: rem(80);

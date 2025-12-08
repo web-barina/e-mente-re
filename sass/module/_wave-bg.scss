@@ -37,7 +37,7 @@
   /* なみなみ背景の余白 */
   margin-top: calc(var(--_mask-height) * -1);
   padding-top: var(--_mask-height);
-  padding-bottom: 0;
+  padding-bottom: rem(50); //元は0
 
   /* デコレーション背景 */
   background-image: url(../../assets/images/common/bg-deco-sp.png);
