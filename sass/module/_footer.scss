@@ -1,13 +1,63 @@
 @use '../global' as *;
 
-.footer {
-  position: relative;
+.footer__layout {
   display: flex;
-  justify-content: center;
-  align-items: center;
-  height: rem(500);
+  flex-direction: row;
+  gap: rem(50);
+  justify-content: space-between;
+}
+.footer__logo {
+  transition: all 0.3s ease;
+  width: rem(350);
+  aspect-ratio: 350 / 91;
+}
+.footer__logo:hover {
+  opacity: 0.8;
 }
 
-.footer p {
-  font-size: 100px;
+.footer__address,
+.footer__tel,
+.footer__fax {
+  font-size: maxrem(18);
+  font-family: $gen;
+  font-weight: $bold;
+  letter-spacing: 0.075em;
+  line-height: calc(34 / 18);
+  color: $black_171717;
+}
+.footer__copy {
+  font-size: maxrem(14);
+  font-family: $gen; //nunito
+  font-weight: $bold;
+  letter-spacing: 0em;
+  line-height: calc(40 / 14);
+  color: $black_171717;
+}
+.footer__button-wrapper {
+  display: flex;
+  flex-direction: row;
+  gap: rem(20);
+  @include mq(md) {
+    flex-direction: column;
+  }
+}
+.footer__button {
+  border-radius: 100vmax;
+  padding-block: rem(20);
+  padding-left: rem(50);
+  padding-right: rem(30);
+  border: 2px solid $green_498800;
+  font-size: maxrem(22);
+  font-family: $noto; //nunito
+  font-weight: $green_498800;
+  letter-spacing: 0.075em;
+  line-height: calc(40 / 22);
+  color: $green_498800;
+  text-transform: uppercase;
+  background-color: $white;
+  transition: all 0.3s ease;
+}
+.footer__button:hover {
+  background-color: $green_498800;
+  color: $white;
 }
