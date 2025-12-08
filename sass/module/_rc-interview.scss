@@ -19,7 +19,7 @@
   flex-direction: column;
   gap: rem(80);
   @include mq(md) {
-    gap: rem(30);
+    gap: rem(50);
   }
 }
 .rc-interview__section {
@@ -27,7 +27,7 @@
   grid-template-columns: 1fr 1fr;
 
   @include mq(md) {
-    flex-direction: column;
+    grid-template-columns: 1fr;
     gap: rem(20);
   }
 }
@@ -164,7 +164,7 @@
   margin-left: 0;
 
   @include mq(md) {
-    margin-right: 0;
+    margin-inline: auto;
   }
 }
 .rc-interview__image--as1 img {
