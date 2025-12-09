@@ -105,6 +105,7 @@
   border-radius: 100vmax;
   @include mq(md) {
     padding-block: rem(5);
+    align-items: flex-start;
   }
 }
 .rc-interview__question::before {
@@ -119,7 +120,7 @@
 }
 .rc-interview__question-number {
   font-size: maxrem(18);
-  font-family: $noto; //nunito
+  font-family: $nunito;
   font-weight: $bold;
   letter-spacing: 0.075em;
   line-height: 1.5;
@@ -132,6 +133,8 @@
   letter-spacing: 0.075em;
   line-height: 1.5;
   color: $white;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
 }
 /*-------------クエスチョンここまで-------------*/
 
