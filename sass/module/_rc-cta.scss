@@ -1,0 +1,22 @@
+@use '../global' as *;
+
+.rc-cta {
+  background-color: $green_6db41c;
+  padding-top: rem(100);
+  padding-bottom: rem(200);
+}
+.rc-cta__inner.inner {
+  @include mq(md) {
+    max-width: rem(540);
+  }
+}
+.rc-cta__layout {
+  display: flex;
+  flex-direction: row;
+  gap: rem(30);
+  justify-content: center;
+  align-items: center;
+  @include mq(md) {
+    flex-direction: column;
+  }
+}

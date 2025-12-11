@@ -1,0 +1,200 @@
+@use '../global' as *;
+
+.rc-interview {
+  position: relative;
+  padding: rem(100) 0;
+  overflow: clip;
+
+  @include mq(md) {
+    padding: rem(50) 0;
+  }
+}
+.rc-interview__inner.inner {
+  @include mq(md) {
+    max-width: rem(540);
+  }
+}
+.rc-interview__section-layout {
+  display: flex;
+  flex-direction: column;
+  gap: rem(80);
+  @include mq(md) {
+    gap: rem(50);
+  }
+}
+.rc-interview__section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  @include mq(md) {
+    grid-template-columns: 1fr;
+    gap: rem(20);
+  }
+}
+
+@include mq(md) {
+  .rc-interview__section-layout {
+    flex-direction: column;
+  }
+
+  // SP時の順序: text → image → description
+  .rc-interview__text {
+    order: 1;
+  }
+  .rc-interview__image {
+    order: 2;
+  }
+  .rc-interview__description {
+    order: 3;
+  }
+}
+
+.rc-interview__content {
+  display: flex;
+  flex-direction: column;
+  gap: rem(23);
+
+  @include mq(md) {
+    display: contents; // SP時は子要素を直接の子要素として扱う
+    gap: rem(20);
+  }
+}
+
+.rc-interview__text {
+  display: flex;
+  flex-direction: column;
+  gap: rem(18);
+
+  @include mq(md) {
+    width: 100%;
+    gap: rem(10);
+  }
+}
+
+.rc-interview__heading {
+  font-size: rem(30);
+  font-weight: $black;
+  line-height: calc(50 / 30);
+  letter-spacing: 0.075em;
+  color: $black_171717;
+  @include mq(md) {
+    font-size: maxrem(22);
+  }
+}
+.rc-interview__description {
+  font-size: rem(18);
+  font-weight: $regular;
+  line-height: calc(36 / 18);
+  letter-spacing: 0.075em;
+  color: $black_171717;
+  @include mq(md) {
+    font-size: maxrem(16);
+  }
+}
+
+/*-------------クエスチョン-------------*/
+.rc-interview__question {
+  position: relative;
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  gap: rem(5);
+  background-color: $green_6db41c;
+  padding-block: rem(3);
+  padding-inline: rem(20);
+  border-radius: 100vmax;
+  @include mq(md) {
+    padding-block: rem(5);
+    align-items: flex-start;
+  }
+}
+.rc-interview__question::before {
+  content: '';
+  position: absolute;
+  bottom: rem(-9);
+  left: rem(20);
+  width: rem(11);
+  height: rem(11);
+  background-color: $green_6db41c;
+  clip-path: polygon(50% 100%, 0 0, 100% 0);
+}
+.rc-interview__question-number {
+  font-size: maxrem(18);
+  font-family: $nunito;
+  font-weight: $bold;
+  letter-spacing: 0.075em;
+  line-height: 1.5;
+  color: $white;
+}
+.rc-interview__question-text {
+  font-size: maxrem(16);
+  font-family: $gen;
+  font-weight: $bold;
+  letter-spacing: 0.075em;
+  line-height: 1.5;
+  color: $white;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+/*-------------クエスチョンここまで-------------*/
+
+/*-------------画像共通-------------*/
+.rc-interview__image {
+  width: calc(100% - rem(50));
+  margin-left: rem(50);
+  @include mq(md) {
+    margin-left: 0;
+    width: 70%;
+    margin-inline: auto;
+  }
+}
+.rc-interview__image img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  aspect-ratio: 600 / 400; //デフォルトではこの比率
+  display: block;
+  border-radius: rem(50);
+  @include mq(md) {
+    border-radius: rem(20);
+  }
+}
+/*-------------画像共通ここまで-------------*/
+
+/*-------------画像個別-------------*/
+.rc-interview__image--as1 {
+  margin-right: rem(50);
+  margin-left: 0;
+
+  @include mq(md) {
+    margin-inline: auto;
+  }
+}
+.rc-interview__image--as1 img {
+  aspect-ratio: 600 / 600;
+}
+.rc-interview__section-image {
+  width: 100%;
+}
+.rc-interview__section-image img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  aspect-ratio: 1300 / 600;
+  display: block;
+  border-radius: rem(50);
+  @include mq(md) {
+    border-radius: rem(20);
+  }
+}
+/*-------------画像個別ここまで-------------*/
+
+/*-------------キャラクター-------------*/
+.rc-interview__character {
+  width: 100%;
+  margin-top: rem(113);
+  @include mq(md) {
+    margin-top: rem(50);
+  }
+}
+/*-------------キャラクターここまで-------------*/

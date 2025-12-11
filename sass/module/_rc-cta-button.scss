@@ -1,0 +1,54 @@
+@use '../global' as *;
+
+//ボタン共通設定
+.rc-cta-button {
+  display: inline-block;
+  width: 100%;
+  padding-block: rem(107);
+  text-align: center;
+  border-radius: rem(20);
+  transition: all 0.3s ease;
+  @include mq(md) {
+    padding-block: rem(50);
+  }
+}
+.rc-cta-button__arrow {
+}
+.rc-cta-button__text {
+  font-size: maxrem(70);
+  font-family: $nunito;
+  font-weight: $black;
+  letter-spacing: 0em;
+  line-height: calc(70 / 70);
+  text-transform: uppercase;
+  @include mq(md) {
+    font-size: maxrem(40);
+  }
+}
+//黄色ボタン
+.rc-cta-button--yellow {
+  background-color: $yellow_f1cf00;
+}
+.rc-cta-button--yellow .rc-cta-button__text {
+  color: $green_498800;
+}
+//青ボタン
+.rc-cta-button--blue {
+  background-color: $blue_005de8;
+}
+.rc-cta-button--blue .rc-cta-button__text {
+  color: $white;
+}
+@media (any-hover: hover) {
+  .rc-cta-button:hover {
+  }
+  .rc-cta-button--yellow:hover {
+    background-color: $white;
+  }
+  .rc-cta-button--blue:hover {
+    background-color: $white;
+  }
+  .rc-cta-button--blue:hover .rc-cta-button__text {
+    color: $blue_005de8;
+  }
+}

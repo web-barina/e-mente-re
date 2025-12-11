@@ -15,7 +15,8 @@ $padding-sp: 20px;
 // フォントの種類
 //---------------------------
 $gen: 'source-han-sans-japanese', '游ゴシック', YuGothic, 'ヒラギノ角ゴ Pro W3', 'Hiragino Kaku Gothic Pro', Verdana, 'メイリオ', Meiryo, Osaka, 'ＭＳ Ｐゴシック', 'MS PGothic', sans-serif; // Adobe Fonts | 源ノ角ゴシック JP
-
+$noto: 'Noto Sans JP', sans-serif;
+$nunito: 'Nunito Sans', sans-serif;
 //---------------------------
 // 文字の太さ
 //---------------------------
@@ -35,7 +36,10 @@ $black_171717: #171717;
 $green_6db41c: #6db41c;
 $yellow_f1cf00: #f1cf00;
 $red_be0000: #be0000;
-
+$blue_005de8: #005de8;
+$green_498800: #498800;
+$green_5da71e: #5da71e; //フッター矢印
+$yellow_f1c103: #f1c103; //フッター矢印
 //ブレイクポイント
 $breakpoints: (
   sm: 375,
